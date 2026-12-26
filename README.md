@@ -1,5 +1,7 @@
 # Clash Configuration
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 个人使用的 Clash 代理配置文件，支持链式代理、负载均衡和智能分流。
 
 ## 📋 目录
